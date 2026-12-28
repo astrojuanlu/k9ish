@@ -35,7 +35,7 @@ jobs:
 
       - name: Pack the snap
         id: pack
-        uses: canonical/craft-actions/snapcraft/pack@d2add174925f9bca7b0a826010c8e1ce2a4bbc3d # v1
+        uses: canonical/craft-actions/snapcraft/pack@88a0380ce7249ee4d7fc8afa3008b1f7d096f369 # v1
 
       - name: Upload and release to latest/edge
         env:
